@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>50/30/20 Budget Calculator — Paycheck Splitter | Smart Money Tools</title>
+  <meta name="description" content="Free 50/30/20 budget calculator. Enter your after-tax paycheck (weekly, bi-weekly, or monthly) to instantly split your income into Needs, Wants, and Savings.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>50/30/20 Budget Calculator</h1>
+      <p class="subtitle">Split your after-tax paycheck into Needs, Wants, and Savings.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="incomeInput">After-Tax Paycheck ($)</label>
+        <input type="number" id="incomeInput" placeholder="0.00" inputmode="decimal" step="0.01" min="0">
+      </div>
+
+      <div class="input-group">
+        <label>Pay Frequency</label>
+        <div class="freq-buttons">
+          <button type="button" class="freq-btn" data-freq="weekly">Weekly</button>
+          <button type="button" class="freq-btn" data-freq="biweekly">Bi-Weekly</button>
+          <button type="button" class="freq-btn active" data-freq="monthly">Monthly</button>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="result-card needs">
+          <div class="result-header">
+            <span>50% Needs</span>
+            <strong id="needsAmount">$0.00</strong>
+          </div>
+          <p class="result-desc">Rent/mortgage, groceries, utilities, minimum debt payments, transit.</p>
+        </div>
+
+        <div class="result-card wants">
+          <div class="result-header">
+            <span>30% Wants</span>
+            <strong id="wantsAmount">$0.00</strong>
+          </div>
+          <p class="result-desc">Dining out, streaming subscriptions, hobbies, travel, shopping.</p>
+        </div>
+
+        <div class="result-card savings">
+          <div class="result-header">
+            <span>20% Savings & Debt</span>
+            <strong id="savingsAmount">$0.00</strong>
+          </div>
+          <p class="result-desc">Emergency fund, investments, extra loan/credit card payments.</p>
+        </div>
+
+        <div class="monthly-summary">
+          <span>Estimated Monthly Take-Home:</span>
+          <strong id="monthlyEquiv">$0.00 / mo</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How the 50/30/20 Budget Rule Works</h2>
+      <p>The 50/30/20 rule is a simple percentage budget based on your net (after-tax) income. Instead of tracking dozens of tiny spending categories, you divide every paycheck into three clear buckets:</p>
+      <ul>
+        <li><strong>50% for Needs:</strong> Essential bills you must pay to live and work.</li>
+        <li><strong>30% for Wants:</strong> Lifestyle upgrades and non-essential fun money.</li>
+        <li><strong>20% for Savings & Extra Debt Payoff:</strong> Building wealth and paying down balances faster.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your income stays in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
