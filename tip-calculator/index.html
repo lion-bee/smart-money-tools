@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tip & Bill Split Calculator — Smart Money Tools</title>
+  <meta name="description" content="Free, instant tip calculator and bill splitter. Calculate tips before or after tax and split bills evenly between friends.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Tip & Bill Split Calculator</h1>
+      <p class="subtitle">Fast, private, and no signup required.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="billAmount">Bill Amount ($)</label>
+        <input type="number" id="billAmount" placeholder="0.00" inputmode="decimal" step="0.01" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="taxAmount">Tax Included in Bill ($) <span class="optional">(Optional — for pre-tax tip)</span></label>
+        <input type="number" id="taxAmount" placeholder="0.00" inputmode="decimal" step="0.01" min="0">
+      </div>
+
+      <div class="input-group">
+        <label>Select Tip %</label>
+        <div class="tip-buttons">
+          <button type="button" class="tip-btn" data-tip="15">15%</button>
+          <button type="button" class="tip-btn active" data-tip="18">18%</button>
+          <button type="button" class="tip-btn" data-tip="20">20%</button>
+          <button type="button" class="tip-btn" data-tip="25">25%</button>
+        </div>
+        <input type="number" id="customTip" placeholder="Or enter custom %" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="splitCount">Split Between (People)</label>
+        <div class="split-controls">
+          <button type="button" id="decreaseSplit" aria-label="Decrease people">−</button>
+          <input type="number" id="splitCount" value="1" inputmode="numeric" min="1">
+          <button type="button" id="increaseSplit" aria-label="Increase people">+</button>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Tip Amount</span>
+          <strong id="tipTotal">$0.00</strong>
+        </div>
+        <div class="result-row">
+          <span>Total Bill (with Tip)</span>
+          <strong id="grandTotal">$0.00</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Each Person Pays</span>
+          <strong id="perPerson">$0.00</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
