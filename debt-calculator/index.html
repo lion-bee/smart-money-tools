@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Card & Debt Payoff Calculator — Save on Interest | Smart Money Tools</title>
+  <meta name="description" content="Free credit card and loan payoff calculator. Calculate how many months to become debt-free and how much interest you save by adding extra monthly payments.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Debt & Credit Card Payoff Calculator</h1>
+      <p class="subtitle">See how fast extra payments eliminate high-interest debt.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="balanceInput">Current Balance ($)</label>
+        <input type="number" id="balanceInput" placeholder="e.g. 5000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="aprInput">Interest Rate / APR (%)</label>
+        <input type="number" id="aprInput" placeholder="e.g. 19.99" step="0.01" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="paymentInput">Base Monthly Payment ($)</label>
+        <input type="number" id="paymentInput" placeholder="e.g. 150" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="extraInput">Extra Monthly Payment ($) <span class="optional">(Optional)</span></label>
+        <input type="number" id="extraInput" placeholder="e.g. 50" inputmode="decimal" min="0">
+      </div>
+
+      <div id="warningMsg" class="warning-msg" style="display:none;">
+        Your monthly payment must be higher than the monthly interest charge to pay off this balance.
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Payoff Time (Without Extra)</span>
+          <strong id="baseMonths">0 mos</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>New Payoff Time</span>
+          <strong id="newMonths">0 mos</strong>
+        </div>
+        <div class="result-row">
+          <span>Total Interest Paid</span>
+          <strong id="totalInterest">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Interest Saved with Extra Payment</span>
+          <strong id="interestSaved" style="color:#34d399;">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>Avalanche vs. Snowball Debt Payoff Methods</h2>
+      <p>Paying even $25 to $100 extra each month goes directly toward your principal balance, dramatically cutting compound credit card interest. If you have multiple balances, choose one of these proven strategies:</p>
+      <ul>
+        <li><strong>Debt Avalanche (Saves Most Money):</strong> Put all extra payments toward the debt with the highest interest rate (APR) first while paying minimums on the rest.</li>
+        <li><strong>Debt Snowball (Fastest Motivation):</strong> Pay off your smallest dollar balance first to eliminate a monthly bill quickly, then roll that payment into the next debt.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your balances stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
