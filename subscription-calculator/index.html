@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subscription Drain Calculator — Yearly & 10-Year Cost | Smart Money Tools</title>
+  <meta name="description" content="Free subscription cost calculator. Add your recurring bills to see your true yearly total and how much that money could grow over 10 years if invested.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Subscription Drain Calculator</h1>
+      <p class="subtitle">See what recurring bills really cost you over time.</p>
+    </header>
+
+    <section class="card">
+      <div class="add-row">
+        <input type="text" id="subName" placeholder="Name (e.g., Netflix, Gym)">
+        <div class="amount-cycle">
+          <input type="number" id="subCost" placeholder="0.00" inputmode="decimal" step="0.01" min="0">
+          <select id="subCycle" aria-label="Billing cycle">
+            <option value="monthly">/ mo</option>
+            <option value="yearly">/ yr</option>
+          </select>
+          <button type="button" id="addBtn" class="add-btn">Add</button>
+        </div>
+      </div>
+
+      <ul id="subList" class="sub-list"></ul>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Monthly Total</span>
+          <strong id="monthlyTotal">$0.00</strong>
+        </div>
+        <div class="result-row">
+          <span>Yearly Drain</span>
+          <strong id="yearlyTotal">$0.00</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>10-Year Opportunity Cost (8%)</span>
+          <strong id="tenYearTotal">$0.00</strong>
+        </div>
+      </div>
+
+      <button type="button" id="clearBtn" class="reset-btn">Clear List</button>
+    </section>
+
+    <footer class="promo-footer">
+      <p>100% private — nothing is saved to a server or synced to a bank.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
