@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emergency Fund & High-Interest Savings Calculator | Smart Money Tools</title>
+  <meta name="description" content="Free emergency fund and high-interest savings calculator (HISA / HYSA). Calculate your 3 to 6 month safety net and see how much more interest a high-yield account earns.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Emergency Fund & High-Interest Savings</h1>
+      <p class="subtitle">Find your 3–6 month target and compare high-yield interest.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="expensesInput">Monthly Essential Expenses ($)</label>
+        <input type="number" id="expensesInput" placeholder="e.g. 2500" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label>Safety Net Target</label>
+        <div class="month-buttons">
+          <button type="button" class="month-btn" data-months="3">3 Mos</button>
+          <button type="button" class="month-btn active" data-months="6">6 Mos</button>
+          <button type="button" class="month-btn" data-months="9">9 Mos</button>
+          <button type="button" class="month-btn" data-months="12">12 Mos</button>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="currentSavingsInput">Current Emergency Savings ($) <span class="optional">(Optional)</span></label>
+        <input type="number" id="currentSavingsInput" placeholder="e.g. 3000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="apyInput">High-Interest Savings Rate (%)</label>
+        <input type="number" id="apyInput" placeholder="e.g. 4.25" step="0.05" inputmode="decimal" min="0">
+      </div>
+
+      <div class="results">
+        <div class="result-row highlight">
+          <span>Emergency Fund Goal</span>
+          <strong id="goalAmount">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Still Needed to Reach Goal</span>
+          <strong id="remainingAmount">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>1-Year Interest on Goal (High-Yield)</span>
+          <strong id="highYieldEarned" style="color:#34d399;">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Extra Earned vs. 0.01% Big Bank</span>
+          <strong id="extraEarned" style="color:#38bdf8;">+$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How Much Should You Keep in an Emergency Fund?</h2>
+      <p>Financial planners recommend keeping <strong>3 to 6 months</strong> of essential living expenses (rent or mortgage, groceries, utilities, insurance, and minimum debt payments) in a liquid, risk-free account so unexpected job loss or repairs never force you into credit card debt.</p>
+      <ul>
+        <li><strong>Why Account Type Matters:</strong> Traditional big-bank savings accounts often pay around 0.01% interest, whereas a High-Interest Savings Account (HISA in Canada or HYSA in the US) keeps your cash instantly accessible while earning meaningful yearly interest.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your numbers stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
