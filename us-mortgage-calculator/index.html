@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>US Mortgage Payment Calculator — All 50 States, Property Tax & PMI | Smart Money Tools</title>
+  <meta name="description" content="Free US mortgage payment calculator with all 50 states property tax rates, principal and interest, PMI, and homeowners insurance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <span class="country-badge">🇺🇸 USA</span>
+      <h1>US Mortgage Payment Calculator</h1>
+      <p class="subtitle">Includes state property tax estimates, home insurance, and PMI.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="stateSelect">State (Auto-Estimates Property Tax)</label>
+        <select id="stateSelect">
+          <option value="AL">Alabama (AL)</option>
+          <option value="AK">Alaska (AK)</option>
+          <option value="AZ">Arizona (AZ)</option>
+          <option value="AR">Arkansas (AR)</option>
+          <option value="CA" selected>California (CA)</option>
+          <option value="CO">Colorado (CO)</option>
+          <option value="CT">Connecticut (CT)</option>
+          <option value="DE">Delaware (DE)</option>
+          <option value="DC">District of Columbia (DC)</option>
+          <option value="FL">Florida (FL)</option>
+          <option value="GA">Georgia (GA)</option>
+          <option value="HI">Hawaii (HI)</option>
+          <option value="ID">Idaho (ID)</option>
+          <option value="IL">Illinois (IL)</option>
+          <option value="IN">Indiana (IN)</option>
+          <option value="IA">Iowa (IA)</option>
+          <option value="KS">Kansas (KS)</option>
+          <option value="KY">Kentucky (KY)</option>
+          <option value="LA">Louisiana (LA)</option>
+          <option value="ME">Maine (ME)</option>
+          <option value="MD">Maryland (MD)</option>
+          <option value="MA">Massachusetts (MA)</option>
+          <option value="MI">Michigan (MI)</option>
+          <option value="MN">Minnesota (MN)</option>
+          <option value="MS">Mississippi (MS)</option>
+          <option value="MO">Missouri (MO)</option>
+          <option value="MT">Montana (MT)</option>
+          <option value="NE">Nebraska (NE)</option>
+          <option value="NV">Nevada (NV)</option>
+          <option value="NH">New Hampshire (NH)</option>
+          <option value="NJ">New Jersey (NJ)</option>
+          <option value="NM">New Mexico (NM)</option>
+          <option value="NY">New York (NY)</option>
+          <option value="NC">North Carolina (NC)</option>
+          <option value="ND">North Dakota (ND)</option>
+          <option value="OH">Ohio (OH)</option>
+          <option value="OK">Oklahoma (OK)</option>
+          <option value="OR">Oregon (OR)</option>
+          <option value="PA">Pennsylvania (PA)</option>
+          <option value="RI">Rhode Island (RI)</option>
+          <option value="SC">South Carolina (SC)</option>
+          <option value="SD">South Dakota (SD)</option>
+          <option value="TN">Tennessee (TN)</option>
+          <option value="TX">Texas (TX)</option>
+          <option value="UT">Utah (UT)</option>
+          <option value="VT">Vermont (VT)</option>
+          <option value="VA">Virginia (VA)</option>
+          <option value="WA">Washington (WA)</option>
+          <option value="WV">West Virginia (WV)</option>
+          <option value="WI">Wisconsin (WI)</option>
+          <option value="WY">Wyoming (WY)</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="priceInput">Home Price ($ USD)</label>
+        <input type="number" id="priceInput" placeholder="e.g. 425000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="downPaymentInput">Down Payment ($ USD)</label>
+        <input type="number" id="downPaymentInput" placeholder="e.g. 85000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="rateInput">Mortgage Interest Rate (%)</label>
+        <input type="number" id="rateInput" placeholder="e.g. 6.45" step="0.01" inputmode="decimal" min="0" max="25">
+      </div>
+
+      <div class="input-group">
+        <label>Loan Term</label>
+        <div class="term-buttons">
+          <button type="button" class="term-btn" data-years="15">15 Years</button>
+          <button type="button" class="term-btn" data-years="20">20 Years</button>
+          <button type="button" class="term-btn active" data-years="30">30 Years</button>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="insuranceInput">Est. Annual Homeowners Insurance ($ USD) <span class="optional">(Optional)</span></label>
+        <input type="number" id="insuranceInput" placeholder="e.g. 1500" inputmode="decimal" min="0">
+      </div>
+
+      <div class="results">
+        <div class="result-row highlight">
+          <span>Total Monthly Payment</span>
+          <strong id="totalMonthlyDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Principal &amp; Interest</span>
+          <strong id="piDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Est. Monthly Property Tax (<span id="taxRateLabel">0.71%</span>)</span>
+          <strong id="taxDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Monthly Home Insurance</span>
+          <strong id="insDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Est. Monthly PMI (&lt;20% Down)</span>
+          <strong id="pmiDisplay">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>What Makes Up Your Monthly US Mortgage Payment (PITI)</h2>
+      <p>Lenders evaluate your housing budget using <strong>PITI</strong>—Principal, Interest, Taxes, and Insurance—rather than just the base loan payment:</p>
+      <ul>
+        <li><strong>State Property Taxes:</strong> Effective property tax rates vary dramatically across the US—from under 0.35% in states like Hawaii and Alabama to over 1.7% in Texas, Illinois, and New Jersey.</li>
+        <li><strong>Private Mortgage Insurance (PMI):</strong> On conventional loans with less than 20% down, lenders add PMI (typically ~0.5% to 0.8% of the loan annually) until your equity reaches 20%.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your home details stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
