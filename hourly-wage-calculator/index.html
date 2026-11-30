@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hourly Wage to Salary & True Cost of Purchase Calculator | Smart Money Tools</title>
+  <meta name="description" content="Free salary to hourly wage converter and true cost calculator. Find your hourly pay rate and see how many hours of work it takes to buy any item.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Hourly Wage & Purchase Cost</h1>
+      <p class="subtitle">Convert salary to hourly pay and see what purchases really cost in work hours.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label>Pay Type</label>
+        <div class="mode-buttons">
+          <button type="button" class="mode-btn active" data-mode="salary">Annual Salary</button>
+          <button type="button" class="mode-btn" data-mode="hourly">Hourly Rate</button>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label for="payInput" id="payLabel">Annual Salary ($)</label>
+        <input type="number" id="payInput" placeholder="e.g. 55000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="hoursPerWeek">Hours Worked per Week</label>
+        <input type="number" id="hoursPerWeek" placeholder="e.g. 40" inputmode="decimal" min="1" max="168">
+      </div>
+
+      <div class="input-group">
+        <label for="itemPrice">Item Price to Buy ($) <span class="optional">(Optional)</span></label>
+        <input type="number" id="itemPrice" placeholder="e.g. 200" inputmode="decimal" min="0">
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Hourly Rate</span>
+          <strong id="hourlyDisplay">$0.00 / hr</strong>
+        </div>
+        <div class="result-row">
+          <span>Monthly Equivalent</span>
+          <strong id="monthlyDisplay">$0 / mo</strong>
+        </div>
+        <div class="result-row">
+          <span>Annual Equivalent</span>
+          <strong id="annualDisplay">$0 / yr</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Work Time to Buy Item</span>
+          <strong id="workHoursDisplay">0 hrs</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>Why Measuring Purchases in Work Hours Stops Impulse Spending</h2>
+      <p>Price tags only show dollars, making it easy to overlook how much time you traded to earn that money. Converting an item's price into hours of your life gives you an instant gut check before hitting checkout.</p>
+      <ul>
+        <li><strong>Standard Full-Time Formula:</strong> Based on 52 weeks per year (for example, 40 hours/week equals 2,080 working hours annually).</li>
+        <li><strong>Pro Tip:</strong> Enter your <em>after-tax</em> take-home pay to see the true number of take-home hours required to pay off a purchase.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your pay details stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
