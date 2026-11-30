@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Net Worth & Financial Independence Calculator | Smart Money Tools</title>
+  <meta name="description" content="Free Net Worth and Financial Independence calculator. Total your assets minus debts and calculate your exact retirement portfolio target based on your custom retirement length.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Net Worth & Financial Independence</h1>
+      <p class="subtitle">Calculate your net worth and exact freedom portfolio target.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="investmentsInput">Invested Assets ($) <span class="optional">(Stocks, ETFs, TFSA/401k, High-Yield Cash)</span></label>
+        <input type="number" id="investmentsInput" placeholder="e.g. 45000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="otherAssetsInput">Other Assets ($) <span class="optional">(Optional — Home equity, vehicle)</span></label>
+        <input type="number" id="otherAssetsInput" placeholder="e.g. 15000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="debtInput">Total Debts ($) <span class="optional">(Optional — Loans, credit cards, mortgage)</span></label>
+        <input type="number" id="debtInput" placeholder="e.g. 8000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="monthlySpendInput">Target Monthly Retirement Spending ($)</label>
+        <input type="number" id="monthlySpendInput" placeholder="e.g. 3000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="yearsRetiredInput">Planned Retirement Length: <strong id="yearsRetiredLabel" style="color:#38bdf8;">30 years</strong></label>
+        <input type="range" id="yearsRetiredInput" min="10" max="60" value="30">
+        <div class="range-hints">
+          <span>10 yrs</span>
+          <span>30 yrs (Standard)</span>
+          <span>60 yrs (Early)</span>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Your Total Net Worth</span>
+          <strong id="netWorthDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Safe Withdrawal Rate / Multiplier</span>
+          <strong id="rateMultDisplay">4.0% (25.0x)</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Financial Independence Target</span>
+          <strong id="fiTargetDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Invested Gap Remaining</span>
+          <strong id="gapDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Progress Toward Target</span>
+          <strong id="progressDisplay" style="color:#34d399;">0%</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How Your Financial Independence Target Is Calculated</h2>
+      <p>Your <strong>Financial Independence (FI) Target</strong> is the invested portfolio size needed so investment returns can cover your annual living costs without running out of money over your planned retirement length:</p>
+      <ul>
+        <li><strong>The Formula:</strong> <code>Annual Spending ÷ Safe Withdrawal Rate</code>.</li>
+        <li><strong>Why Retirement Length Matters:</strong> A traditional <strong>30-year retirement</strong> uses a standard <strong>4.0% withdrawal rate (25x annual expenses)</strong>. If you retire early for <strong>45 to 60 years</strong>, your portfolio needs extra protection against inflation and market downturns, automatically scaling down to a safer <strong>3.25%–3.5% withdrawal rate (~28.6x–30.8x expenses)</strong>.</li>
+        <li><strong>Invested Assets vs. Net Worth:</strong> Home equity and vehicles increase your Net Worth, while liquid investments generate the cash flow that funds your independence.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your financial details stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
