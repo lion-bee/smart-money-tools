@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canadian Mortgage Payment Calculator — By Province & CMHC | Smart Money Tools</title>
+  <meta name="description" content="Free Canadian mortgage calculator with true semi-annual compounding, CMHC insurance, monthly or bi-weekly payments, and provincial property transfer tax estimates.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <span class="country-badge">🇨🇦 Canada</span>
+      <h1>Canadian Mortgage Calculator</h1>
+      <p class="subtitle">Includes semi-annual compounding, CMHC insurance & provincial transfer tax.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="provinceSelect">Province / Territory</label>
+        <select id="provinceSelect">
+          <option value="BC" selected>British Columbia (BC)</option>
+          <option value="ON">Ontario (ON)</option>
+          <option value="AB">Alberta (AB)</option>
+          <option value="QC">Quebec (QC)</option>
+          <option value="MB">Manitoba (MB)</option>
+          <option value="SK">Saskatchewan (SK)</option>
+          <option value="NS">Nova Scotia (NS)</option>
+          <option value="NB">New Brunswick (NB)</option>
+          <option value="NL">Newfoundland & Labrador (NL)</option>
+          <option value="PE">Prince Edward Island (PE)</option>
+          <option value="YT">Yukon (YT)</option>
+          <option value="NT">Northwest Territories (NT)</option>
+          <option value="NU">Nunavut (NU)</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="priceInput">Home Price ($ CAD)</label>
+        <input type="number" id="priceInput" placeholder="e.g. 550000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="downPaymentInput">Down Payment ($ CAD)</label>
+        <input type="number" id="downPaymentInput" placeholder="e.g. 55000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="rateInput">Mortgage Interest Rate (%)</label>
+        <input type="number" id="rateInput" placeholder="e.g. 4.79" step="0.01" inputmode="decimal" min="0" max="25">
+      </div>
+
+      <div class="input-group">
+        <label>Amortization Period</label>
+        <div class="amort-buttons">
+          <button type="button" class="amort-btn" data-years="15">15 Yrs</button>
+          <button type="button" class="amort-btn" data-years="20">20 Yrs</button>
+          <button type="button" class="amort-btn active" data-years="25">25 Yrs</button>
+          <button type="button" class="amort-btn" data-years="30">30 Yrs</button>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <label>Payment Frequency</label>
+        <div class="freq-buttons">
+          <button type="button" class="freq-btn active" data-freq="monthly">Monthly</button>
+          <button type="button" class="freq-btn" data-freq="biweekly">Bi-Weekly</button>
+        </div>
+      </div>
+
+      <div class="results">
+        <div class="result-row highlight">
+          <span id="paymentLabel">Estimated Monthly Payment</span>
+          <strong id="paymentDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Down Payment %</span>
+          <strong id="downPercentDisplay">0%</strong>
+        </div>
+        <div class="result-row">
+          <span>CMHC Default Insurance</span>
+          <strong id="cmhcDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Total Mortgage Principal</span>
+          <strong id="totalLoanDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Est. Provincial Transfer / Reg. Tax</span>
+          <strong id="transferTaxDisplay" style="color:#38bdf8;">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How Canadian Mortgages Are Calculated</h2>
+      <p>Unlike US mortgages that compound monthly, Canadian fixed-rate mortgages legally compound <strong>semi-annually (twice per year)</strong>, which slightly lowers your effective monthly rate compared to a US loan at the same headline percentage.</p>
+      <ul>
+        <li><strong>Minimum Down Payment & CMHC Insurance:</strong> In Canada, putting down less than 20% requires mortgage default insurance (ranging from 2.8% to 4.0% of the loan), which is added to your mortgage balance.</li>
+        <li><strong>Provincial Transfer Taxes Vary Widely:</strong> Provinces like BC and Ontario charge tiered Land/Property Transfer Taxes at closing, while Alberta and Saskatchewan charge only small title/registration fees (first-time buyers in several provinces may qualify for rebates).</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your Canadian home numbers stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
