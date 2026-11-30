@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Canadian Side Hustle & Freelance Tax Calculator (CRA + CPP) | Smart Money Tools</title>
+  <meta name="description" content="Free Canadian side hustle and self-employed tax calculator. Select your province or territory to estimate CRA federal/provincial tax, CPP contributions, and net take-home profit.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <span class="country-badge">🇨🇦 Canada</span>
+      <h1>Side Hustle & Freelance Tax</h1>
+      <p class="subtitle">See how much to set aside for CRA income tax & CPP by province.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="provinceSelect">Province / Territory</label>
+        <select id="provinceSelect">
+          <option value="BC" selected>British Columbia (BC)</option>
+          <option value="ON">Ontario (ON)</option>
+          <option value="AB">Alberta (AB)</option>
+          <option value="QC">Quebec (QC)</option>
+          <option value="MB">Manitoba (MB)</option>
+          <option value="SK">Saskatchewan (SK)</option>
+          <option value="NS">Nova Scotia (NS)</option>
+          <option value="NB">New Brunswick (NB)</option>
+          <option value="NL">Newfoundland & Labrador (NL)</option>
+          <option value="PE">Prince Edward Island (PE)</option>
+          <option value="YT">Yukon (YT)</option>
+          <option value="NT">Northwest Territories (NT)</option>
+          <option value="NU">Nunavut (NU)</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="dayJobInput">Regular T4 Day-Job Income ($ CAD) <span class="optional">(Optional)</span></label>
+        <input type="number" id="dayJobInput" placeholder="e.g. 55000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="sideIncomeInput">Gross Side Hustle / Freelance Income ($ CAD)</label>
+        <input type="number" id="sideIncomeInput" placeholder="e.g. 15000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="expensesInput">Business Expenses / Write-Offs ($ CAD) <span class="optional">(Optional)</span></label>
+        <input type="number" id="expensesInput" placeholder="e.g. 2500" inputmode="decimal" min="0">
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Net Side-Hustle Profit</span>
+          <strong id="netProfitDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Est. Federal + Provincial Tax</span>
+          <strong id="incomeTaxDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Est. Self-Employed CPP / QPP (11.9%)</span>
+          <strong id="cppDisplay">$0</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Safe Amount to Set Aside (<span id="setAsidePct">0%</span>)</span>
+          <strong id="totalTaxDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Estimated Net Take-Home Pay</span>
+          <strong id="takeHomeDisplay" style="color:#34d399;">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How Side Hustle Taxes Work in Canada</h2>
+      <p>When you earn self-employment, gig, or creator income in Canada, taxes are not automatically deducted from your payouts. Entering your regular T4 salary ensures your side income is taxed at your true combined marginal tax bracket:</p>
+      <ul>
+        <li><strong>Double CPP Contribution:</strong> Self-employed Canadians pay both the employee and employer portions of CPP (11.9% combined on net self-employment income above $3,500, up to the annual maximum), though the employer half is tax-deductible.</li>
+        <li><strong>$30,000 GST/HST Rule:</strong> Once your gross self-employment revenue exceeds $30,000 over four consecutive quarters, you must register for a CRA GST/HST number and collect sales tax from Canadian clients.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your Canadian income details stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
