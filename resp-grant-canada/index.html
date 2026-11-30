@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RESP Education Grant Calculator (Canada) — 20% CESG Match | Smart Money Tools</title>
+  <meta name="description" content="Free Canadian RESP calculator. See how much free 20% Canada Education Savings Grant (CESG) money you get from the government and your child's total education fund at age 18.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <span class="country-badge">🇨🇦 Canada</span>
+      <h1>RESP Education Grant Calculator</h1>
+      <p class="subtitle">Calculate your free 20% government CESG match and total education fund.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="childAgeInput">Child's Current Age (0–17)</label>
+        <input type="number" id="childAgeInput" placeholder="e.g. 2" inputmode="numeric" min="0" max="17">
+      </div>
+
+      <div class="input-group">
+        <label for="currentRespInput">Current RESP Balance ($ CAD) <span class="optional">(Optional)</span></label>
+        <input type="number" id="currentRespInput" placeholder="e.g. 2500" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="monthlyContribInput">Monthly Contribution ($ CAD)</label>
+        <input type="number" id="monthlyContribInput" placeholder="e.g. 208" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="returnInput">Expected Annual Return (%)</label>
+        <input type="number" id="returnInput" placeholder="e.g. 6.5" step="0.1" inputmode="decimal" min="0" max="25">
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Your Total Contributions</span>
+          <strong id="userTotalDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Free Government CESG Grants</span>
+          <strong id="grantTotalDisplay" style="color:#34d399;">+$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Investment Growth</span>
+          <strong id="growthDisplay">$0</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Estimated RESP at Age 18</span>
+          <strong id="finalTotalDisplay">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How the Canadian RESP & CESG 20% Match Works</h2>
+      <p>A <strong>Registered Education Savings Plan (RESP)</strong> grows tax-deferred and unlocks free money from the Government of Canada through the <strong>Canada Education Savings Grant (CESG)</strong>:</p>
+      <ul>
+        <li><strong>20% Basic Grant Match:</strong> The federal government matches 20% of your contributions up to <strong>$500 per year</strong> (achieved by contributing $2,500/year, or roughly <strong>$208.33/month</strong>).</li>
+        <li><strong>$7,200 Lifetime Limit:</strong> Each child can receive up to <strong>$7,200</strong> in total CESG grants through the end of the calendar year they turn 17.</li>
+        <li><strong>Catch-Up Room:</strong> If you miss a year, unused CESG room carries forward so you can claim up to $1,000 in grants in a single year by contributing $5,000.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your family savings details stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
