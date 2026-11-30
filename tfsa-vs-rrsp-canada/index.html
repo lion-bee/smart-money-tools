@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TFSA vs. RRSP Calculator (Canada) — By Income & Province | Smart Money Tools</title>
+  <meta name="description" content="Free Canadian TFSA vs. RRSP calculator. Enter your province and annual income to automatically compare after-tax retirement wealth and RRSP tax refunds.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <span class="country-badge">🇨🇦 Canada</span>
+      <h1>TFSA vs. RRSP Calculator</h1>
+      <p class="subtitle">Enter your income and province to see which account wins for you.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="provinceSelect">Province / Territory</label>
+        <select id="provinceSelect">
+          <option value="ON">Ontario (ON)</option>
+          <option value="BC" selected>British Columbia (BC)</option>
+          <option value="AB">Alberta (AB)</option>
+          <option value="QC">Quebec (QC)</option>
+          <option value="MB">Manitoba (MB)</option>
+          <option value="SK">Saskatchewan (SK)</option>
+          <option value="NS">Nova Scotia (NS)</option>
+          <option value="NB">New Brunswick (NB)</option>
+          <option value="NL">Newfoundland & Labrador (NL)</option>
+          <option value="PE">Prince Edward Island (PE)</option>
+          <option value="OTHER">Territories (YT / NT / NU)</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="currentIncomeInput">Current Annual Income ($ CAD)</label>
+        <input type="number" id="currentIncomeInput" placeholder="e.g. 75000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="retireIncomeInput">Expected Retirement Annual Income ($ CAD)</label>
+        <input type="number" id="retireIncomeInput" placeholder="e.g. 45000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="contribInput">Annual Contribution ($ CAD)</label>
+        <input type="number" id="contribInput" placeholder="e.g. 7000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="yearsInput">Years Invested: <strong id="yearsLabel" style="color:#38bdf8;">20 years</strong></label>
+        <input type="range" id="yearsInput" min="1" max="40" value="20">
+      </div>
+
+      <div class="input-group">
+        <label for="returnInput">Expected Annual Return (%)</label>
+        <input type="number" id="returnInput" placeholder="e.g. 7.5" step="0.1" inputmode="decimal" min="0" max="30">
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Est. Tax Rate (Now → Retirement)</span>
+          <strong id="taxBracketDisplay">0% → 0%</strong>
+        </div>
+        <div class="result-row">
+          <span>Annual RRSP Tax Refund</span>
+          <strong id="refundDisplay" style="color:#34d399;">$0 / yr</strong>
+        </div>
+        <div class="result-row">
+          <span>TFSA Final Value (Tax-Free)</span>
+          <strong id="tfsaDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>RRSP (Refund Reinvested)</span>
+          <strong id="rrspReinvestDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>RRSP (If Refund Spent)</span>
+          <strong id="rrspSpentDisplay">$0</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Best Option</span>
+          <strong id="winnerDisplay">—</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>TFSA vs. RRSP: Which One Wins in Canada?</h2>
+      <p>Both accounts shelter your investments from yearly capital gains and dividend taxes, but they tax your money at opposite ends:</p>
+      <ul>
+        <li><strong>When RRSP Wins:</strong> If you earn a higher income today than you expect to withdraw in retirement—and you reinvest your annual RRSP tax refund—the RRSP produces more after-tax wealth.</li>
+        <li><strong>When TFSA Wins:</strong> If your current income is in a lower tax bracket (typically under $55,000–$65,000 CAD), you expect higher retirement income, or you want flexible withdrawals before retirement without affecting OAS benefits, a TFSA is usually better.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your Canadian income details stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
