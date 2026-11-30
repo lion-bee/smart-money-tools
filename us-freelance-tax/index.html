@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>US Side Hustle & Freelance Tax Calculator (1099 & SE Tax) | Smart Money Tools</title>
+  <meta name="description" content="Free US freelance and 1099 side hustle tax calculator. Select your state and filing status to estimate IRS 15.3% self-employment tax, federal/state income tax, and safe quarterly savings.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <span class="country-badge">🇺🇸 USA</span>
+      <h1>Side Hustle & Freelance Tax</h1>
+      <p class="subtitle">Estimate 1099 self-employment tax, federal &amp; state tax, and net take-home pay.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="stateSelect">State</label>
+        <select id="stateSelect">
+          <option value="AL">Alabama (AL)</option>
+          <option value="AK">Alaska (AK)</option>
+          <option value="AZ">Arizona (AZ)</option>
+          <option value="AR">Arkansas (AR)</option>
+          <option value="CA" selected>California (CA)</option>
+          <option value="CO">Colorado (CO)</option>
+          <option value="CT">Connecticut (CT)</option>
+          <option value="DE">Delaware (DE)</option>
+          <option value="DC">District of Columbia (DC)</option>
+          <option value="FL">Florida (FL)</option>
+          <option value="GA">Georgia (GA)</option>
+          <option value="HI">Hawaii (HI)</option>
+          <option value="ID">Idaho (ID)</option>
+          <option value="IL">Illinois (IL)</option>
+          <option value="IN">Indiana (IN)</option>
+          <option value="IA">Iowa (IA)</option>
+          <option value="KS">Kansas (KS)</option>
+          <option value="KY">Kentucky (KY)</option>
+          <option value="LA">Louisiana (LA)</option>
+          <option value="ME">Maine (ME)</option>
+          <option value="MD">Maryland (MD)</option>
+          <option value="MA">Massachusetts (MA)</option>
+          <option value="MI">Michigan (MI)</option>
+          <option value="MN">Minnesota (MN)</option>
+          <option value="MS">Mississippi (MS)</option>
+          <option value="MO">Missouri (MO)</option>
+          <option value="MT">Montana (MT)</option>
+          <option value="NE">Nebraska (NE)</option>
+          <option value="NV">Nevada (NV)</option>
+          <option value="NH">New Hampshire (NH)</option>
+          <option value="NJ">New Jersey (NJ)</option>
+          <option value="NM">New Mexico (NM)</option>
+          <option value="NY">New York (NY)</option>
+          <option value="NC">North Carolina (NC)</option>
+          <option value="ND">North Dakota (ND)</option>
+          <option value="OH">Ohio (OH)</option>
+          <option value="OK">Oklahoma (OK)</option>
+          <option value="OR">Oregon (OR)</option>
+          <option value="PA">Pennsylvania (PA)</option>
+          <option value="RI">Rhode Island (RI)</option>
+          <option value="SC">South Carolina (SC)</option>
+          <option value="SD">South Dakota (SD)</option>
+          <option value="TN">Tennessee (TN)</option>
+          <option value="TX">Texas (TX)</option>
+          <option value="UT">Utah (UT)</option>
+          <option value="VT">Vermont (VT)</option>
+          <option value="VA">Virginia (VA)</option>
+          <option value="WA">Washington (WA)</option>
+          <option value="WV">West Virginia (WV)</option>
+          <option value="WI">Wisconsin (WI)</option>
+          <option value="WY">Wyoming (WY)</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="filingSelect">Filing Status</label>
+        <select id="filingSelect">
+          <option value="single" selected>Single</option>
+          <option value="married">Married Filing Jointly</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="w2Input">Regular W-2 Day-Job Income ($ USD) <span class="optional">(Optional)</span></label>
+        <input type="number" id="w2Input" placeholder="e.g. 65000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="grossSideInput">Gross 1099 / Freelance Income ($ USD)</label>
+        <input type="number" id="grossSideInput" placeholder="e.g. 18000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="expensesInput">Business Write-Offs / Expenses ($ USD) <span class="optional">(Optional)</span></label>
+        <input type="number" id="expensesInput" placeholder="e.g. 3000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Net 1099 Profit</span>
+          <strong id="netProfitDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Self-Employment Tax (15.3%)</span>
+          <strong id="seTaxDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Est. Federal + State Income Tax</span>
+          <strong id="incomeTaxDisplay">$0</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Safe Amount to Set Aside (<span id="setAsidePct">0%</span>)</span>
+          <strong id="totalTaxDisplay">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Estimated Net Take-Home Pay</span>
+          <strong id="takeHomeDisplay" style="color:#34d399;">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How US 1099 &amp; Freelance Taxes Are Calculated</h2>
+      <p>Unlike traditional W-2 jobs where taxes are withheld from every paycheck, 1099 freelancers and gig workers owe both income tax and self-employment tax:</p>
+      <ul>
+        <li><strong>15.3% Self-Employment Tax:</strong> Covers both the employee and employer halves of Social Security (12.4%) and Medicare (2.9%) on 92.35% of your net freelance profit, with half deductible from federal taxable income.</li>
+        <li><strong>20% QBI Deduction &amp; State Taxes:</strong> Most sole proprietors qualify for the 20% Qualified Business Income (QBI) deduction on federal income tax, while state income taxes range from 0% (in states like TX, FL, WA, and NV) up to 9%+ in higher-tax states.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — your tax numbers stay in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
