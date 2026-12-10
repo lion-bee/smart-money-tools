@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compound Growth & TFSA / Roth IRA Calculator | Smart Money Tools</title>
+  <meta name="description" content="Free compound interest and tax-free savings calculator. Calculate how much wealth you can build over 1 to 40 years with monthly contributions.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <a href="../" class="back-link">← All Tools</a>
+
+    <header>
+      <h1>Compound Growth Calculator</h1>
+      <p class="subtitle">Project long-term compound wealth over 1 to 40 years.</p>
+    </header>
+
+    <section class="card">
+      <div class="input-group">
+        <label for="initialDeposit">Starting Balance ($)</label>
+        <input type="number" id="initialDeposit" placeholder="e.g. 1000" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="monthlyContrib">Monthly Contribution ($)</label>
+        <input type="number" id="monthlyContrib" placeholder="e.g. 300" inputmode="decimal" min="0">
+      </div>
+
+      <div class="input-group">
+        <label for="yearsInput">Years to Grow: <strong id="yearsLabel" style="color:#38bdf8;">20 years</strong></label>
+        <input type="range" id="yearsInput" min="1" max="40" value="20">
+      </div>
+
+      <div class="input-group">
+        <label for="rateInput">Expected Annual Return (%)</label>
+        <input type="number" id="rateInput" placeholder="e.g. 8" step="0.1" inputmode="decimal" min="0" max="30">
+      </div>
+
+      <div class="results">
+        <div class="result-row">
+          <span>Your Total Contributions</span>
+          <strong id="totalPrincipal">$0</strong>
+        </div>
+        <div class="result-row">
+          <span>Total Compound Growth</span>
+          <strong id="totalInterest" style="color:#34d399;">+$0</strong>
+        </div>
+        <div class="result-row highlight">
+          <span>Future Portfolio Value</span>
+          <strong id="futureValue">$0</strong>
+        </div>
+      </div>
+
+      <button type="button" id="resetBtn" class="reset-btn">Reset</button>
+    </section>
+
+    <article class="info-section">
+      <h2>How Compound Growth Works</h2>
+      <p>Compound growth happens when your investment returns start earning their own returns over time—creating an accelerating snowball effect the longer your money stays invested.</p>
+      <ul>
+        <li><strong>Time Beats Timing:</strong> Starting even 5 years earlier often builds more wealth than doubling your monthly contributions later in life.</li>
+        <li><strong>Historical Benchmark:</strong> Broad stock market index funds have historically averaged roughly 7% to 9% annually over multi-decade horizons before inflation.</li>
+      </ul>
+    </article>
+
+    <footer class="promo-footer">
+      <p>100% private — runs locally in your browser with zero bank sync.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
