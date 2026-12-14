@@ -1,24 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <url><loc>https://getsmartmoneytools.com</loc><priority>1.0</priority></url>
-  <url><loc>https://getsmartmoneytools.comtip-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.combudget-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comsubscription-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comemergency-fund-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comdebt-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comsavings-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comdca-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comhourly-wage-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comfire-calculator/</loc><priority>0.8</priority></url>
-  <url><loc>https://getsmartmoneytools.comtfsa-vs-rrsp-canada/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comresp-grant-canada/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comcanadian-mortgage-calculator/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comcanadian-side-hustle-tax/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comroth-vs-traditional-ira/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comus-mortgage-calculator/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comus-freelance-tax/</loc><priority>0.9</priority></url>
-  <url><loc>https://getsmartmoneytools.comabout/</loc><priority>0.5</priority></url>
-  <url><loc>https://getsmartmoneytools.comfaq/</loc><priority>0.5</priority></url>
-  <url><loc>https://getsmartmoneytools.comcontact/</loc><priority>0.5</priority></url>
-  <url><loc>https://getsmartmoneytools.comprivacy/</loc><priority>0.5</priority></url>
+<urlset xmlns="http://sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://getsmartmoneytools.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://getsmartmoneytools.com/tip-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/budget-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/subscription-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/emergency-fund-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/debt-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/savings-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/dca-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/hourly-wage-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/fire-calculator/</loc><priority>0.8</priority></url>
+  <url><loc>https://getsmartmoneytools.com/tfsa-vs-rrsp-canada/</loc><priority>0.9</priority></url>
+  <url><loc>https://getsmartmoneytools.com/resp-grant-canada/</loc><priority>0.9</priority></url>
+  <url><loc>https://getsmartmoneytools.com/canadian-mortgage-calculator/</loc><priority>0.9</priority></url>
+  <url><loc>https://getsmartmoneytools.com/canadian-side-hustle-tax/</loc><priority>0.9</priority></url>
+
+  <url><loc>https://getsmartmoneytools.com/canadian-car-loan-calculator/</loc><priority>0.9</priority></url>
+
+  <url><loc>https://getsmartmoneytools.com/roth-vs-traditional-ira/</loc><priority>0.9</priority></url>
+  <url><loc>https://getsmartmoneytools.com/us-mortgage-calculator/</loc><priority>0.9</priority></url>
+  <url><loc>https://getsmartmoneytools.com/us-freelance-tax/</loc><priority>0.9</priority></url>
+  <url><loc>https://getsmartmoneytools.com/about/</loc><priority>0.5</priority></url>
+  <url><loc>https://getsmartmoneytools.com/faq/</loc><priority>0.5</priority></url>
+  <url><loc>https://getsmartmoneytools.com/contact/</loc><priority>0.5</priority></url>
+  <url><loc>https://getsmartmoneytools.com/privacy/</loc><priority>0.5</priority></url>
 </urlset>
